@@ -1,0 +1,34 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not paste tokens, session databases, or chat content. Report security issues privately (see SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the command or chat request, and the expected and actual result.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options: [CLI, VS Code dashboard, Agent plugin (Copilot CLI), Agent plugin (VS Code)]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: OS, Node.js, Python, VS Code or Copilot CLI, and this tool's version.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Relevant `sources`, `warnings`, and `errors` from `npm run usage -- --json` (redact project names if needed).
+      render: json

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "copilot-usage-tools",
+  "version": "0.1.0",
+  "description": "Show GitHub Copilot premium quota, local token usage per day and conversation, and a quota pacing recommendation from agent chat.",
+  "author": { "name": "HaoranChen95", "url": "https://github.com/HaoranChen95" },
+  "homepage": "https://github.com/HaoranChen95/copilot-usage-tools#readme",
+  "repository": "https://github.com/HaoranChen95/copilot-usage-tools",
+  "license": "MIT",
+  "keywords": ["copilot", "quota", "usage", "tokens", "premium-requests"]
+}

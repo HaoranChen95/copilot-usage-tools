@@ -1,0 +1,54 @@
+{
+  "name": "copilot-usage-tools",
+  "displayName": "Copilot Usage Tools",
+  "description": "View local GitHub Copilot usage and account quota in VS Code or the CLI.",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "HaoranChen95",
+  "publisher": "HaoranChen95",
+  "homepage": "https://github.com/HaoranChen95/copilot-usage-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HaoranChen95/copilot-usage-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HaoranChen95/copilot-usage-tools/issues"
+  },
+  "keywords": [
+    "copilot",
+    "quota",
+    "usage",
+    "tokens",
+    "agent-plugin"
+  ],
+  "type": "module",
+  "main": "./src/extension.cjs",
+  "engines": {
+    "vscode": "^1.100.0",
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "copilotUsage.openDashboard",
+        "title": "Copilot Usage: Open Dashboard"
+      },
+      {
+        "command": "copilotUsage.refresh",
+        "title": "Copilot Usage: Refresh"
+      }
+    ]
+  },
+  "scripts": {
+    "usage": "node ./src/cli.mjs",
+    "test": "node --test",
+    "test:python": "python -m unittest discover -s test -p test_*.py"
+  },
+  "dependencies": {
+    "@microsoft/copilot-sdk": "2.0.16"
+  }
+}
